@@ -19,7 +19,7 @@
             "open_issues": 32,
             "owner": "Nic30",
             "repo": "hdlConvertor",
-            "stars": 336,
+            "stars": 337,
             "topics": [
               "antrl4",
               "fpga",
@@ -198,7 +198,7 @@
                 "open_issues": 512,
                 "owner": "chipsalliance",
                 "repo": "chisel",
-                "stars": 4843,
+                "stars": 4844,
                 "topics": [
                   "chip-generator",
                   "chisel",
@@ -330,7 +330,7 @@
                 "open_issues": 210,
                 "owner": "wavedrom",
                 "repo": "wavedrom",
-                "stars": 3531,
+                "stars": 3532,
                 "topics": [
                   "diagram",
                   "hacktoberfest",
@@ -358,8 +358,8 @@
                 "id": 16267,
                 "language": "Verilog",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-25T09:05:15Z",
-                "open_issues": 233,
+                "last_commit": "2026-11-28T20:20:21Z",
+                "open_issues": 238,
                 "owner": "steveicarus",
                 "repo": "iverilog",
                 "stars": 3762,
@@ -379,11 +379,11 @@
                 "id": 46439446,
                 "language": "VHDL",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-27T06:49:27Z",
-                "open_issues": 333,
+                "last_commit": "2026-11-28T15:31:55Z",
+                "open_issues": 335,
                 "owner": "ghdl",
                 "repo": "ghdl",
-                "stars": 2935,
+                "stars": 2936,
                 "topics": [
                   "compiler",
                   "gcc",
@@ -418,10 +418,10 @@
                 "language": "C++",
                 "license": "ISC",
                 "last_commit": "2026-11-28T02:18:15Z",
-                "open_issues": 601,
+                "open_issues": 602,
                 "owner": "YosysHQ",
                 "repo": "yosys",
-                "stars": 4929,
+                "stars": 4934,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:43:09.912Z"
@@ -446,7 +446,7 @@
                 "language": "Verilog",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T21:27:42Z",
-                "open_issues": 30,
+                "open_issues": 31,
                 "owner": "The-OpenROAD-Project",
                 "repo": "OpenSTA",
                 "stars": 655,
@@ -514,7 +514,7 @@
                 "open_issues": 61,
                 "owner": "YosysHQ",
                 "repo": "sby",
-                "stars": 571,
+                "stars": 572,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:43:09.912Z"
@@ -535,7 +535,7 @@
                 "open_issues": 399,
                 "owner": "cocotb",
                 "repo": "cocotb",
-                "stars": 2590,
+                "stars": 2592,
                 "topics": [
                   "python",
                   "test",
@@ -595,7 +595,7 @@
             "open_issues": 203,
             "owner": "google",
             "repo": "skywater-pdk",
-            "stars": 3817,
+            "stars": 3819,
             "topics": [
               "asic",
               "asic-library",
@@ -795,10 +795,10 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T08:52:45Z",
-            "open_issues": 60,
+            "open_issues": 62,
             "owner": "scikit-rf",
             "repo": "scikit-rf",
-            "stars": 970,
+            "stars": 972,
             "topics": [
               "electronics",
               "engineering",
@@ -976,7 +976,7 @@
                 "open_issues": 29,
                 "owner": "VLSIDA",
                 "repo": "OpenRAM",
-                "stars": 1184,
+                "stars": 1185,
                 "topics": [
                   "gds",
                   "magic",
@@ -1090,7 +1090,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:15:29.543Z",
+    "last_updated": "2026-11-29T13:33:27.753Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome open source hardware design tools",
