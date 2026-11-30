@@ -4,9 +4,9 @@ A curated list of awesome open source hardware design tools with a focus on chip
 
 For electronic hardware tools without a focus on chip design see:
 
-<https://github.com/kitspace/awesome-electronics> ⭐ 8,408 | 🐛 40 | 📅 2026-10-12
+<https://github.com/kitspace/awesome-electronics> ⭐ 8,411 | 🐛 40 | 📅 2026-11-30
 
-Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,876 | 🐛 18 | 🌐 Python | 📅 2026-11-28.
+Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 338,119 | 🐛 19 | 🌐 Python | 📅 2026-11-28.
 
 ## Semi Custom Design/ FPGAs
 
@@ -29,15 +29,15 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python) ⭐ 337,87
 
 ### Hardware Description Languages
 
-[freechipsproject/Chisel](https://github.com/freechipsproject/chisel3/) ⭐ 4,844 | 🐛 512 | 🌐 Scala | 📅 2026-11-25 - Hardware Description Language embedded in Scala developed at UC Berkeley
+[freechipsproject/Chisel](https://github.com/freechipsproject/chisel3/) ⭐ 4,846 | 🐛 512 | 🌐 Scala | 📅 2026-11-25 - Hardware Description Language embedded in Scala developed at UC Berkeley
 
 [phanrahan/Magma](https://github.com/phanrahan/magma) ⭐ 265 | 🐛 195 | 🌐 Python | 📅 2024-10-19 - A Hardware Description Language embedded in Python
 
-[llvm/circt](https://github.com/llvm/circt) ⭐ 2,281 | 🐛 1,259 | 🌐 C++ | 📅 2026-11-27 - Intermediate representation for rtl (used by Chisel)
+[llvm/circt](https://github.com/llvm/circt) ⭐ 2,282 | 🐛 1,263 | 🌐 C++ | 📅 2026-11-27 - Intermediate representation for rtl (used by Chisel)
 
 [myhdl/MyHDL](https://github.com/myhdl/myhdl) ⭐ 1,131 | 🐛 132 | 🌐 Python | 📅 2026-09-14 - Python as a Hardware Description and Verification Language
 
-[clash-lang/clash-compiler](https://github.com/clash-lang/clash-compiler) ⭐ 1,636 | 🐛 398 | 🌐 Haskell | 📅 2026-11-26 - A Hardware Description Language written and inspired by Haskell
+[clash-lang/clash-compiler](https://github.com/clash-lang/clash-compiler) ⭐ 1,636 | 🐛 400 | 🌐 Haskell | 📅 2026-11-26 - A Hardware Description Language written and inspired by Haskell
 
 A much more detailed and specific list for hardware description languages can be found at [drom/awesome-hdl](https://github.com/drom/awesome-hdl) ⭐ 1,181 | 🐛 5 | 📅 2026-10-27.
 
@@ -45,17 +45,17 @@ A much more detailed and specific list for hardware description languages can be
 
 [gtkwave](http://gtkwave.sourceforge.net/) - GTK based waveform viewer
 
-[wavedrom/wavedrom](https://github.com/wavedrom/wavedrom) ⭐ 3,532 | 🐛 210 | 🌐 JavaScript | 📅 2026-10-25 - Timing Diagrams in Java Script
+[wavedrom/wavedrom](https://github.com/wavedrom/wavedrom) ⭐ 3,532 | 🐛 210 | 🌐 JavaScript | 📅 2026-11-30 - Timing Diagrams in Java Script
 
 ### Simulation
 
-[steveicarus/iverilog](https://github.com/steveicarus/iverilog) ⭐ 3,762 | 🐛 238 | 🌐 Verilog | 📅 2026-11-28 - Icarus Verilog Simulator
+[steveicarus/iverilog](https://github.com/steveicarus/iverilog) ⭐ 3,767 | 🐛 240 | 🌐 Verilog | 📅 2026-11-30 - Icarus Verilog Simulator
 
-[ghdl/ghdl](https://github.com/ghdl/ghdl) ⭐ 2,936 | 🐛 335 | 🌐 VHDL | 📅 2026-11-28 - VHDL Simulator
+[ghdl/ghdl](https://github.com/ghdl/ghdl) ⭐ 2,940 | 🐛 336 | 🌐 VHDL | 📅 2026-11-28 - VHDL Simulator
 
 ### Synthesis
 
-[YosysHQ/yosys](https://github.com/YosysHQ/yosys) ⭐ 4,934 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 - Synthesis Flow
+[YosysHQ/yosys](https://github.com/YosysHQ/yosys) ⭐ 4,937 | 🐛 603 | 🌐 C++ | 📅 2026-11-30 - Synthesis Flow
 
 ### Timing Analysis
 
@@ -67,7 +67,7 @@ A much more detailed and specific list for hardware description languages can be
 
 [YosysHQ/SymbiYosys](https://github.com/YosysHQ/SymbiYosys) ⭐ 572 | 🐛 61 | 🌐 Python | 📅 2026-11-24 - formal verification flow and tool
 
-[cocotb/cocotb](https://github.com/cocotb/cocotb) ⭐ 2,592 | 🐛 399 | 🌐 Python | 📅 2026-11-27 - Creating Verilog/VHDL testbenches with python
+[cocotb/cocotb](https://github.com/cocotb/cocotb) ⭐ 2,594 | 🐛 404 | 🌐 Python | 📅 2026-11-30 - Creating Verilog/VHDL testbenches with python
 
 ## Open Source PDK
 
@@ -89,15 +89,15 @@ A much more detailed and specific list for hardware description languages can be
 
 [EDDRSoftware/oaFileParser](https://github.com/EDDRSoftware/oaFileParser) ⭐ 16 | 🐛 1 | 🌐 C++ | 📅 2017-06-24 - oaFile Parser
 
-[scikit-rf/scikit-rf](https://github.com/scikit-rf/scikit-rf) ⭐ 972 | 🐛 62 | 🌐 Python | 📅 2026-11-27 - RF and Microwave Design in scikit
+[scikit-rf/scikit-rf](https://github.com/scikit-rf/scikit-rf) ⭐ 973 | 🐛 63 | 🌐 Python | 📅 2026-11-27 - RF and Microwave Design in scikit
 
 [mph-/lcapy](https://github.com/mph-/lcapy) ⭐ 306 | 🐛 41 | 🌐 Python | 📅 2026-08-16 - Lcapy is a Python package for linear circuit analysis. It uses SymPy for symbolic mathematics.
 
 [YosysHQ/PADRING](https://github.com/YosysHQ/padring) ⭐ 27 | 🐛 3 | 🌐 C++ | 📅 2023-05-17 - A padring generator for asics
 
-[DegateCommunity/Degate](https://github.com/DegateCommunity/Degate) ⭐ 298 | 🐛 0 | 🌐 C++ | 📅 2024-11-25 - Tool for VLSI reverse engineering
+[DegateCommunity/Degate](https://github.com/DegateCommunity/Degate) ⭐ 299 | 🐛 0 | 🌐 C++ | 📅 2024-11-25 - Tool for VLSI reverse engineering
 
-[cap1tan/wafermap](https://github.com/cap1tan/wafermap) ⭐ 38 | 🐛 1 | 🌐 Python | 📅 2026-10-30 - A python package to plot maps of semiconductor wafers
+[cap1tan/wafermap](https://github.com/cap1tan/wafermap) ⭐ 39 | 🐛 1 | 🌐 Python | 📅 2026-10-30 - A python package to plot maps of semiconductor wafers
 
 [tub-msc/ordec](https://github.com/tub-msc/ordec) ⭐ 125 | 🐛 7 | 🌐 Python | 📅 2026-11-27 -  Custom IC Design Platform
 
@@ -107,13 +107,13 @@ A much more detailed and specific list for hardware description languages can be
 
 [VLSIDA/OpenRAM](https://github.com/VLSIDA/OpenRAM) ⭐ 1,185 | 🐛 29 | 🌐 Python | 📅 2026-10-29 - open-source SRAM Compiler
 
-[KLayout/klayout](https://github.com/KLayout/klayout) ⭐ 1,281 | 🐛 225 | 🌐 C++ | 📅 2026-11-27 - scriptable Layout Viewer and Editor
+[KLayout/klayout](https://github.com/KLayout/klayout) ⭐ 1,281 | 🐛 225 | 🌐 C++ | 📅 2026-11-29 - scriptable Layout Viewer and Editor
 
 ### Simulation
 
 [ngspice](http://ngspice.sourceforge.net/index.html) - Spice Simulator
 
-[FabriceSalvaire/pyspice](https://github.com/FabriceSalvaire/PySpice) ⭐ 883 | 🐛 207 | 🌐 Python | 📅 2026-09-03 - Simulating and creating Spice Circuits with Python
+[FabriceSalvaire/pyspice](https://github.com/FabriceSalvaire/PySpice) ⭐ 883 | 🐛 208 | 🌐 Python | 📅 2026-09-03 - Simulating and creating Spice Circuits with Python
 
 ### Mixed Signal Design
 
@@ -125,4 +125,4 @@ A much more detailed and specific list for hardware description languages can be
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
